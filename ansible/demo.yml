@@ -1,0 +1,13 @@
+---
+- name: Ansible Demo
+  hosts: local
+  tasks:
+
+    - name: Print message
+      debug:
+        msg: "Ansible is working correctly"
+
+    - name: Create file
+      file:
+        path: /tmp/ansible-demo.txt
+        state: touch
